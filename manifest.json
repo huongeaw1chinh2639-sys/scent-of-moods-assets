@@ -1,0 +1,247 @@
+{
+    "title_cn":  "情绪气味台",
+    "title_en":  "The Scent of Moods",
+    "subtitle":  "a little counter for how you feel",
+    "base":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets",
+    "epigraph_open":  {
+                          "en":  "What\u0027s in a name? That which we call a rose / By any other name would smell as sweet.",
+                          "cn":  "名字有什么意义？我们叫作玫瑰的那种花，换个名字，依然芬芳。",
+                          "author":  "莎士比亚《罗密欧与朱丽叶》"
+                      },
+    "epigraph_end":  {
+                         "en":  "A thing of beauty is a joy for ever.",
+                         "cn":  "美的事物是永恒的喜悦。",
+                         "author":  "济慈《恩底弥翁》"
+                     },
+    "mascot":  {
+                   "smell":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/01_girl/A1_girl_smell.png",
+                   "bottle":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/01_girl/A2_girl_bottle.png",
+                   "wave":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/01_girl/A3_girl_wave.png"
+               },
+    "bottle":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/05_bottle/C1_bottle.png",
+    "cardstock":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/06_card/E1_cardstock.png",
+    "paper":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/07_texture/E2_paper.png",
+    "sprites":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/07_texture/F1_sprites.png",
+    "orbit_ids":  [
+                      "M01",
+                      "M02",
+                      "M03",
+                      "M04",
+                      "M05",
+                      "M11"
+                  ],
+    "flowers":  [
+                    "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/06_card/G1_forgetmenot.png",
+                    "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/06_card/G2_cherry.png",
+                    "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/06_card/G3_lilyvalley.png",
+                    "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/06_card/G4_daisy.png",
+                    "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/06_card/G5_tulip.png",
+                    "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/06_card/G6_lily.png"
+                ],
+    "times":  [
+                  {
+                      "id":  "T1",
+                      "cn":  "清晨",
+                      "en":  "Dawn",
+                      "note":  "佛手柑",
+                      "tint":  "#F7DFE2",
+                      "img":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/03_time/T1_dawn.png"
+                  },
+                  {
+                      "id":  "T2",
+                      "cn":  "午后",
+                      "en":  "Afternoon",
+                      "note":  "白桃",
+                      "tint":  "#F5D5C0",
+                      "img":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/03_time/T2_afternoon.png"
+                  },
+                  {
+                      "id":  "T3",
+                      "cn":  "黄昏",
+                      "en":  "Dusk",
+                      "note":  "无花果",
+                      "tint":  "#E5CBE0",
+                      "img":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/03_time/T3_dusk.png"
+                  },
+                  {
+                      "id":  "T4",
+                      "cn":  "深夜",
+                      "en":  "Midnight",
+                      "note":  "香草",
+                      "tint":  "#C9D4EA",
+                      "img":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/03_time/T4_night.png"
+                  }
+              ],
+    "weathers":  [
+                     {
+                         "id":  "W1",
+                         "cn":  "晴",
+                         "en":  "Sunny",
+                         "note":  "橙花",
+                         "effect":  "sun",
+                         "tint":  "#F8DFB8",
+                         "img":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/04_weather/W1_sunny.png"
+                     },
+                     {
+                         "id":  "W2",
+                         "cn":  "雨",
+                         "en":  "Rain",
+                         "note":  "鸢尾、潮湿青苔",
+                         "effect":  "rain",
+                         "tint":  "#C6D6EA",
+                         "img":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/04_weather/W2_rain.png"
+                     },
+                     {
+                         "id":  "W3",
+                         "cn":  "雪",
+                         "en":  "Snow",
+                         "note":  "冷冽白花",
+                         "effect":  "snow",
+                         "tint":  "#E5ECF5",
+                         "img":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/04_weather/W3_snow.png"
+                     },
+                     {
+                         "id":  "W4",
+                         "cn":  "雾",
+                         "en":  "Fog",
+                         "note":  "白茶",
+                         "effect":  "fog",
+                         "tint":  "#E2DFEA",
+                         "img":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/04_weather/W4_fog.png"
+                     }
+                 ],
+    "moods":  [
+                  {
+                      "id":  "M01",
+                      "cn":  "心动",
+                      "en":  "Crush",
+                      "note":  "樱花、玫瑰",
+                      "tint":  "#F2D4D7",
+                      "line":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M01_crush_line.png",
+                      "color":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M01_crush_color.png",
+                      "poem":  "我要在你身上做春天在樱桃树上做的事。",
+                      "author":  "聂鲁达《二十首情诗和一首绝望的歌》第14首"
+                  },
+                  {
+                      "id":  "M02",
+                      "cn":  "开心",
+                      "en":  "Joy",
+                      "note":  "甜橙、阳光",
+                      "tint":  "#F6DFB0",
+                      "line":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M02_joy_line.png",
+                      "color":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M02_joy_color.png",
+                      "poem":  "使生如夏花之绚烂。",
+                      "author":  "泰戈尔《飞鸟集》，郑振铎 译"
+                  },
+                  {
+                      "id":  "M03",
+                      "cn":  "安心",
+                      "en":  "Cozy",
+                      "note":  "牛奶、檀香",
+                      "tint":  "#F1E4D4",
+                      "line":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M03_cozy_line.png",
+                      "color":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M03_cozy_color.png",
+                      "poem":  "别忘了，大地乐于感受你的赤足，风儿渴望与你的发丝嬉戏。",
+                      "author":  "纪伯伦《先知·论衣服》"
+                  },
+                  {
+                      "id":  "M04",
+                      "cn":  "平静",
+                      "en":  "Calm",
+                      "note":  "莲花、绿茶",
+                      "tint":  "#DCE6D8",
+                      "line":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M04_calm_line.png",
+                      "color":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M04_calm_color.png",
+                      "poem":  "我喜欢你是寂静的，仿佛你消失了一样。",
+                      "author":  "聂鲁达《二十首情诗和一首绝望的歌》第15首"
+                  },
+                  {
+                      "id":  "M05",
+                      "cn":  "希望",
+                      "en":  "Hope",
+                      "note":  "白麝香",
+                      "tint":  "#E5E4EC",
+                      "line":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M05_hope_line.png",
+                      "color":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M05_hope_color.png",
+                      "poem":  "希望是长着羽毛的东西，栖息在灵魂里。",
+                      "author":  "艾米莉·狄金森"
+                  },
+                  {
+                      "id":  "M06",
+                      "cn":  "新开始",
+                      "en":  "Fresh Start",
+                      "note":  "雪松、青叶",
+                      "tint":  "#D6E2CE",
+                      "line":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M06_fresh_line.png",
+                      "color":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M06_fresh_color.png",
+                      "poem":  "每一个开端都蕴含着魔力，它守护我们，帮助我们生活。",
+                      "author":  "黑塞《阶段》"
+                  },
+                  {
+                      "id":  "M07",
+                      "cn":  "想念",
+                      "en":  "Longing",
+                      "note":  "干花、旧书页",
+                      "tint":  "#F3D6C4",
+                      "line":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M07_longing_line.png",
+                      "color":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M07_longing_color.png",
+                      "poem":  "可是只要那时我想起你，挚友，一切损失都挽回，一切悲哀都终止。",
+                      "author":  "莎士比亚《十四行诗》第30首"
+                  },
+                  {
+                      "id":  "M08",
+                      "cn":  "孤独",
+                      "en":  "Lonely",
+                      "note":  "琥珀、香根草",
+                      "tint":  "#D4DBE8",
+                      "line":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M08_lonely_line.png",
+                      "color":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M08_lonely_color.png",
+                      "poem":  "没有人认识另一个人，每个人都是孤独的。",
+                      "author":  "黑塞《雾中》"
+                  },
+                  {
+                      "id":  "M09",
+                      "cn":  "忧郁",
+                      "en":  "Blue",
+                      "note":  "雨水、雪松",
+                      "tint":  "#D8D0E4",
+                      "line":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M09_blue_line.png",
+                      "color":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M09_blue_color.png",
+                      "poem":  "你的欢乐，就是你去掉面具的悲伤。",
+                      "author":  "纪伯伦《先知·论欢乐与悲伤》"
+                  },
+                  {
+                      "id":  "M10",
+                      "cn":  "疲惫",
+                      "en":  "Tired",
+                      "note":  "薰衣草、洋甘菊",
+                      "tint":  "#E9D6DF",
+                      "line":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M10_tired_line.png",
+                      "color":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M10_tired_color.png",
+                      "poem":  "睡眠，它把忧虑的乱丝编织起来。",
+                      "author":  "莎士比亚《麦克白》"
+                  },
+                  {
+                      "id":  "M11",
+                      "cn":  "焦虑",
+                      "en":  "Restless",
+                      "note":  "青草、薄荷",
+                      "tint":  "#DCE4DA",
+                      "line":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M11_restless_line.png",
+                      "color":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M11_restless_color.png",
+                      "poem":  "对心中所有未解的事保持耐心，试着去爱那些问题本身。",
+                      "author":  "里尔克《给青年诗人的信》"
+                  },
+                  {
+                      "id":  "M12",
+                      "cn":  "烦躁",
+                      "en":  "Grumpy",
+                      "note":  "粉红胡椒、无花果叶",
+                      "tint":  "#E5D5CE",
+                      "line":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M12_grumpy_line.png",
+                      "color":  "https://huongeaw1chinh2639-sys.github.io/scent-of-moods-assets/02_moods/M12_grumpy_color.png",
+                      "poem":  "你的痛苦，是包裹着你领悟的那层壳正在破裂。",
+                      "author":  "纪伯伦《先知·论痛苦》"
+                  }
+              ]
+}
