@@ -1,2 +1,2 @@
-# scent-of-moods-assets
-Static PNG assets for The Scent of Moods (OJO Showcase)
+﻿# The Scent of Moods — Assets
+Static PNG asset host for OJO showcase.
